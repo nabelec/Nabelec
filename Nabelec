@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NABELEC - Électricité & Climatisation</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  color: #333;
+}
+
+header {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+section {
+  padding: 25px;
+  background: #fff;
+  margin: 15px;
+  border-radius: 8px;
+}
+
+.services {
+  background: #e60000;
+  color: white;
+  text-align: center;
+}
+
+.services h2 {
+  margin-top: 0;
+}
+
+.btn {
+  display: inline-block;
+  background: #000;
+  color: white;
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+footer {
+  background: #000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>NABELEC ⚡</h1>
+  <p>Électricité – Climatisation</p>
+</header>
+
+<section>
+  <h2>Qui sommes-nous ?</h2>
+  <p>
+    NABELEC est une entreprise spécialisée en électricité générale
+    et climatisation. Nous intervenons rapidement pour vos travaux
+    en neuf, rénovation et dépannage.
+  </p>
+</section>
+
+<section class="services">
+  <h2>Nos services</h2>
+  <p>⚡ Électricité générale</p>
+  <p>❄️ Climatisation</p>
+  <p>🔧 Neuf – Rénovation – Dépannage</p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>📞 <strong>06 17 38 43 89</strong></p>
+  <p>✉️ nabelec@laposte.net</p>
+
+  <a class="btn" href="tel:0617384389">📞 Appeler maintenant</a>
+</section>
+
+<footer>
+  <p>© NABELEC - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
